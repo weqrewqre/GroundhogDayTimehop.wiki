@@ -1,0 +1,1 @@
+About the groundhog picture recognition observation application, after starting, wait for the countdown to end for 10 seconds, find one of the two randomly swapped icons among all icons to win!
